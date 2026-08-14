@@ -1,0 +1,72 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Next.js & Frontend Builds
+.next/
+out/
+build/
+dist/
+
+# Python Virtual Environments & Caches
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+ENV/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Environment Variables & Secrets
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+!.env.example
+*.pem
+*.key
+*.crt
+credentials.json
+secrets.json
+
+# Database & Runtime Volumes
+postgres_data/
+pgdata/
+*.sqlite
+*.db
+
+# Logs & Temporary Files
+*.log
+logs/
+tmp/
+temp/
+scratch/
+
+# Runtime Artifacts & Generated Reports
+exports/*.kml
+exports/*.geojson
+reports/*.html
+reports/*.pdf
+
+# Playwright & Browser Automation Artifacts
+playwright-report/
+test-results/
+screenshots/
+videos/
+traces/
+*.png
+*.webp
+!apps/web/public/**/*.png
+
+# IDEs & System Files
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db

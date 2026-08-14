@@ -1,0 +1,1933 @@
+{
+  "taluks_2": [
+    {
+      "code": "4",
+      "name": "BADAMI",
+      "district_code": "2"
+    },
+    {
+      "code": "5",
+      "name": "BAGALKOTE",
+      "district_code": "2"
+    },
+    {
+      "code": "2",
+      "name": "BILAGI",
+      "district_code": "2"
+    },
+    {
+      "code": "7",
+      "name": "GULEDAGUDDA",
+      "district_code": "2"
+    },
+    {
+      "code": "6",
+      "name": "HUNGUND",
+      "district_code": "2"
+    },
+    {
+      "code": "8",
+      "name": "ILKAL",
+      "district_code": "2"
+    },
+    {
+      "code": "1",
+      "name": "JAMAKHANDI",
+      "district_code": "2"
+    },
+    {
+      "code": "3",
+      "name": "MUDHOL",
+      "district_code": "2"
+    },
+    {
+      "code": "9",
+      "name": "RABAKAVI BANAHATTI",
+      "district_code": "2"
+    },
+    {
+      "code": "10",
+      "name": "TERADALA",
+      "district_code": "2"
+    }
+  ],
+  "taluks_12": [
+    {
+      "code": "5",
+      "name": "BALLARI",
+      "district_code": "12"
+    },
+    {
+      "code": "10",
+      "name": "KAMPLI",
+      "district_code": "12"
+    },
+    {
+      "code": "8",
+      "name": "KURUGODU",
+      "district_code": "12"
+    },
+    {
+      "code": "6",
+      "name": "SANDUR",
+      "district_code": "12"
+    },
+    {
+      "code": "4",
+      "name": "SIRUGUPPA",
+      "district_code": "12"
+    }
+  ],
+  "taluks_21": [
+    {
+      "code": "3",
+      "name": "DEVANAHALLI",
+      "district_code": "21"
+    },
+    {
+      "code": "2",
+      "name": "DODDABALLAPURA",
+      "district_code": "21"
+    },
+    {
+      "code": "4",
+      "name": "HOSKOTE",
+      "district_code": "21"
+    },
+    {
+      "code": "1",
+      "name": "NELAMANGALA",
+      "district_code": "21"
+    }
+  ],
+  "taluks_1": [
+    {
+      "code": "2",
+      "name": "ATHANI",
+      "district_code": "1"
+    },
+    {
+      "code": "9",
+      "name": "BAILHONGAL",
+      "district_code": "1"
+    },
+    {
+      "code": "6",
+      "name": "BELAGAVI",
+      "district_code": "1"
+    },
+    {
+      "code": "1",
+      "name": "CHIKKODI",
+      "district_code": "1"
+    },
+    {
+      "code": "4",
+      "name": "GOKAK",
+      "district_code": "1"
+    },
+    {
+      "code": "5",
+      "name": "HUKKERI",
+      "district_code": "1"
+    },
+    {
+      "code": "13",
+      "name": "KAGAVADA",
+      "district_code": "1"
+    },
+    {
+      "code": "7",
+      "name": "KHANAPUR",
+      "district_code": "1"
+    },
+    {
+      "code": "11",
+      "name": "KITTURA",
+      "district_code": "1"
+    },
+    {
+      "code": "14",
+      "name": "MUDALAGI",
+      "district_code": "1"
+    },
+    {
+      "code": "12",
+      "name": "NIPPANI",
+      "district_code": "1"
+    },
+    {
+      "code": "3",
+      "name": "RAIBAG",
+      "district_code": "1"
+    },
+    {
+      "code": "10",
+      "name": "RAMADURG",
+      "district_code": "1"
+    },
+    {
+      "code": "8",
+      "name": "SAVADATTI",
+      "district_code": "1"
+    },
+    {
+      "code": "15",
+      "name": "YARAGATTI",
+      "district_code": "1"
+    }
+  ],
+  "taluks_20": [
+    {
+      "code": "3",
+      "name": "ANEKAL",
+      "district_code": "20"
+    },
+    {
+      "code": "4",
+      "name": "BANGALORE-EAST",
+      "district_code": "20"
+    },
+    {
+      "code": "1",
+      "name": "BANGALORE-NORTH",
+      "district_code": "20"
+    },
+    {
+      "code": "2",
+      "name": "BANGALORE-SOUTH",
+      "district_code": "20"
+    },
+    {
+      "code": "5",
+      "name": "YALAHANKA",
+      "district_code": "20"
+    }
+  ],
+  "taluks_29": [
+    {
+      "code": "3",
+      "name": "CHANNAPATNA",
+      "district_code": "29"
+    },
+    {
+      "code": "5",
+      "name": "HAROHALLI",
+      "district_code": "29"
+    },
+    {
+      "code": "4",
+      "name": "KANAKPURA",
+      "district_code": "29"
+    },
+    {
+      "code": "1",
+      "name": "MAGADI",
+      "district_code": "29"
+    },
+    {
+      "code": "2",
+      "name": "RAMANAGAR",
+      "district_code": "29"
+    }
+  ],
+  "taluks_5": [
+    {
+      "code": "3",
+      "name": "AURAD",
+      "district_code": "5"
+    },
+    {
+      "code": "1",
+      "name": "BASAVAKALYAN",
+      "district_code": "5"
+    },
+    {
+      "code": "2",
+      "name": "BHALKI",
+      "district_code": "5"
+    },
+    {
+      "code": "4",
+      "name": "BIDAR",
+      "district_code": "5"
+    },
+    {
+      "code": "6",
+      "name": "CHITAGUPPA",
+      "district_code": "5"
+    },
+    {
+      "code": "8",
+      "name": "HULASURA",
+      "district_code": "5"
+    },
+    {
+      "code": "5",
+      "name": "HUMNABAD",
+      "district_code": "5"
+    },
+    {
+      "code": "7",
+      "name": "KAMALANAGARA",
+      "district_code": "5"
+    }
+  ],
+  "taluks_27": [
+    {
+      "code": "2",
+      "name": "CHAMARAJANAGARA",
+      "district_code": "27"
+    },
+    {
+      "code": "1",
+      "name": "GUNDLUPET",
+      "district_code": "27"
+    },
+    {
+      "code": "4",
+      "name": "KOLLEGALA",
+      "district_code": "27"
+    },
+    {
+      "code": "5",
+      "name": "KOLLEGALA(HANUR)",
+      "district_code": "27"
+    },
+    {
+      "code": "3",
+      "name": "YALANDUR",
+      "district_code": "27"
+    }
+  ],
+  "taluks_28": [
+    {
+      "code": "4",
+      "name": "BAGEPALLI",
+      "district_code": "28"
+    },
+    {
+      "code": "8",
+      "name": "CHELURU",
+      "district_code": "28"
+    },
+    {
+      "code": "2",
+      "name": "CHIKBALLAPUR",
+      "district_code": "28"
+    },
+    {
+      "code": "6",
+      "name": "CHINTHAMANI",
+      "district_code": "28"
+    },
+    {
+      "code": "1",
+      "name": "GAURIBIDANUR",
+      "district_code": "28"
+    },
+    {
+      "code": "3",
+      "name": "GUDIBANDE",
+      "district_code": "28"
+    },
+    {
+      "code": "7",
+      "name": "MANCHENAHALLI",
+      "district_code": "28"
+    },
+    {
+      "code": "5",
+      "name": "SIDLAGHATTA",
+      "district_code": "28"
+    }
+  ],
+  "taluks_17": [
+    {
+      "code": "8",
+      "name": "AJJAMPURA",
+      "district_code": "17"
+    },
+    {
+      "code": "6",
+      "name": "CHIKKAMAGALURU",
+      "district_code": "17"
+    },
+    {
+      "code": "5",
+      "name": "KADUR",
+      "district_code": "17"
+    },
+    {
+      "code": "9",
+      "name": "KALASA",
+      "district_code": "17"
+    },
+    {
+      "code": "2",
+      "name": "KOPPA",
+      "district_code": "17"
+    },
+    {
+      "code": "7",
+      "name": "MUDIGERE",
+      "district_code": "17"
+    },
+    {
+      "code": "3",
+      "name": "NARASIMHARAJAPURA",
+      "district_code": "17"
+    },
+    {
+      "code": "1",
+      "name": "SRINGERI",
+      "district_code": "17"
+    },
+    {
+      "code": "4",
+      "name": "TARIKERE",
+      "district_code": "17"
+    }
+  ],
+  "taluks_13": [
+    {
+      "code": "2",
+      "name": "CHALLAKERE",
+      "district_code": "13"
+    },
+    {
+      "code": "3",
+      "name": "CHITRADURGA",
+      "district_code": "13"
+    },
+    {
+      "code": "6",
+      "name": "HIRIYUR",
+      "district_code": "13"
+    },
+    {
+      "code": "4",
+      "name": "HOLALKERE",
+      "district_code": "13"
+    },
+    {
+      "code": "5",
+      "name": "HOSADURGA",
+      "district_code": "13"
+    },
+    {
+      "code": "1",
+      "name": "MOLAKALMUR",
+      "district_code": "13"
+    }
+  ],
+  "taluks_24": [
+    {
+      "code": "2",
+      "name": "BANTWAL",
+      "district_code": "24"
+    },
+    {
+      "code": "3",
+      "name": "BELTHANGADY",
+      "district_code": "24"
+    },
+    {
+      "code": "7",
+      "name": "KADABA",
+      "district_code": "24"
+    },
+    {
+      "code": "1",
+      "name": "MANGALORE",
+      "district_code": "24"
+    },
+    {
+      "code": "6",
+      "name": "MUDABIDRI",
+      "district_code": "24"
+    },
+    {
+      "code": "8",
+      "name": "MULKI",
+      "district_code": "24"
+    },
+    {
+      "code": "4",
+      "name": "PUTTUR",
+      "district_code": "24"
+    },
+    {
+      "code": "5",
+      "name": "SULLIA",
+      "district_code": "24"
+    },
+    {
+      "code": "9",
+      "name": "ULLALA",
+      "district_code": "24"
+    }
+  ],
+  "taluks_14": [
+    {
+      "code": "6",
+      "name": "CHANNAGIRI",
+      "district_code": "14"
+    },
+    {
+      "code": "4",
+      "name": "DAVANAGERE",
+      "district_code": "14"
+    },
+    {
+      "code": "1",
+      "name": "HARIHAR",
+      "district_code": "14"
+    },
+    {
+      "code": "5",
+      "name": "HONNALI",
+      "district_code": "14"
+    },
+    {
+      "code": "3",
+      "name": "JAGALUR",
+      "district_code": "14"
+    },
+    {
+      "code": "7",
+      "name": "NYAMATI",
+      "district_code": "14"
+    }
+  ],
+  "taluks_9": [
+    {
+      "code": "7",
+      "name": "ALNAVARA",
+      "district_code": "9"
+    },
+    {
+      "code": "8",
+      "name": "ANNIGERI",
+      "district_code": "9"
+    },
+    {
+      "code": "1",
+      "name": "DHARWAD",
+      "district_code": "9"
+    },
+    {
+      "code": "3",
+      "name": "HUBBALLI",
+      "district_code": "9"
+    },
+    {
+      "code": "6",
+      "name": "HUBBALLI NAGARA",
+      "district_code": "9"
+    },
+    {
+      "code": "4",
+      "name": "KALGATGI",
+      "district_code": "9"
+    },
+    {
+      "code": "5",
+      "name": "KUNDGOL",
+      "district_code": "9"
+    },
+    {
+      "code": "2",
+      "name": "NAVALGUND",
+      "district_code": "9"
+    }
+  ],
+  "taluks_8": [
+    {
+      "code": "3",
+      "name": "GADAG",
+      "district_code": "8"
+    },
+    {
+      "code": "6",
+      "name": "GAJENDRAGAD",
+      "district_code": "8"
+    },
+    {
+      "code": "7",
+      "name": "LAXMESHWAR",
+      "district_code": "8"
+    },
+    {
+      "code": "5",
+      "name": "MUNDARGI",
+      "district_code": "8"
+    },
+    {
+      "code": "1",
+      "name": "NARAGUND",
+      "district_code": "8"
+    },
+    {
+      "code": "2",
+      "name": "RON",
+      "district_code": "8"
+    },
+    {
+      "code": "4",
+      "name": "SHIRAHATTI",
+      "district_code": "8"
+    }
+  ],
+  "taluks_23": [
+    {
+      "code": "5",
+      "name": "ALUR",
+      "district_code": "23"
+    },
+    {
+      "code": "6",
+      "name": "ARKALGUD",
+      "district_code": "23"
+    },
+    {
+      "code": "3",
+      "name": "ARSIKERE",
+      "district_code": "23"
+    },
+    {
+      "code": "2",
+      "name": "BELUR",
+      "district_code": "23"
+    },
+    {
+      "code": "8",
+      "name": "CHANNARAYAPATNA",
+      "district_code": "23"
+    },
+    {
+      "code": "4",
+      "name": "HASSAN",
+      "district_code": "23"
+    },
+    {
+      "code": "7",
+      "name": "HOLENARASIPURA",
+      "district_code": "23"
+    },
+    {
+      "code": "1",
+      "name": "SAKLESHPURA",
+      "district_code": "23"
+    }
+  ],
+  "taluks_11": [
+    {
+      "code": "5",
+      "name": "BYADAGI",
+      "district_code": "11"
+    },
+    {
+      "code": "3",
+      "name": "HANGAL",
+      "district_code": "11"
+    },
+    {
+      "code": "4",
+      "name": "HAVERI",
+      "district_code": "11"
+    },
+    {
+      "code": "6",
+      "name": "HIREKERUR",
+      "district_code": "11"
+    },
+    {
+      "code": "7",
+      "name": "RANEBENNUR",
+      "district_code": "11"
+    },
+    {
+      "code": "8",
+      "name": "RATTEEHALLI",
+      "district_code": "11"
+    },
+    {
+      "code": "2",
+      "name": "SAVANUR",
+      "district_code": "11"
+    },
+    {
+      "code": "1",
+      "name": "SHIGGAON",
+      "district_code": "11"
+    }
+  ],
+  "taluks_4": [
+    {
+      "code": "2",
+      "name": "AFZALPUR",
+      "district_code": "4"
+    },
+    {
+      "code": "1",
+      "name": "ALAND",
+      "district_code": "4"
+    },
+    {
+      "code": "4",
+      "name": "CHINCHOLI",
+      "district_code": "4"
+    },
+    {
+      "code": "6",
+      "name": "CHITTAPUR",
+      "district_code": "4"
+    },
+    {
+      "code": "7",
+      "name": "JEVARGI",
+      "district_code": "4"
+    },
+    {
+      "code": "3",
+      "name": "KALABURAGI",
+      "district_code": "4"
+    },
+    {
+      "code": "11",
+      "name": "KALAGI",
+      "district_code": "4"
+    },
+    {
+      "code": "12",
+      "name": "KAMALAPURA",
+      "district_code": "4"
+    },
+    {
+      "code": "5",
+      "name": "SEDAM",
+      "district_code": "4"
+    },
+    {
+      "code": "17",
+      "name": "SHAHABADA",
+      "district_code": "4"
+    },
+    {
+      "code": "13",
+      "name": "YADRAMI",
+      "district_code": "4"
+    }
+  ],
+  "taluks_25": [
+    {
+      "code": "5",
+      "name": "KUSHALANAGARA",
+      "district_code": "25"
+    },
+    {
+      "code": "1",
+      "name": "MADIKERI",
+      "district_code": "25"
+    },
+    {
+      "code": "4",
+      "name": "PONNAMPETE",
+      "district_code": "25"
+    },
+    {
+      "code": "2",
+      "name": "SOMAWARPET",
+      "district_code": "25"
+    },
+    {
+      "code": "3",
+      "name": "VIRAJPET",
+      "district_code": "25"
+    }
+  ],
+  "taluks_19": [
+    {
+      "code": "10",
+      "name": "BANGARPET",
+      "district_code": "19"
+    },
+    {
+      "code": "12",
+      "name": "K.G.F",
+      "district_code": "19"
+    },
+    {
+      "code": "8",
+      "name": "KOLAR",
+      "district_code": "19"
+    },
+    {
+      "code": "9",
+      "name": "MALUR",
+      "district_code": "19"
+    },
+    {
+      "code": "11",
+      "name": "MULBAGAL",
+      "district_code": "19"
+    },
+    {
+      "code": "7",
+      "name": "SRINIVASPUR",
+      "district_code": "19"
+    }
+  ],
+  "taluks_7": [
+    {
+      "code": "3",
+      "name": "GANGAVATHI",
+      "district_code": "7"
+    },
+    {
+      "code": "7",
+      "name": "KANAKAGIRI",
+      "district_code": "7"
+    },
+    {
+      "code": "5",
+      "name": "KARATAGI",
+      "district_code": "7"
+    },
+    {
+      "code": "4",
+      "name": "KOPPAL",
+      "district_code": "7"
+    },
+    {
+      "code": "6",
+      "name": "KUKANURA",
+      "district_code": "7"
+    },
+    {
+      "code": "2",
+      "name": "KUSHTAGI",
+      "district_code": "7"
+    },
+    {
+      "code": "1",
+      "name": "YELBURGA",
+      "district_code": "7"
+    }
+  ],
+  "taluks_22": [
+    {
+      "code": "1",
+      "name": "KRPET",
+      "district_code": "22"
+    },
+    {
+      "code": "6",
+      "name": "MADDUR",
+      "district_code": "22"
+    },
+    {
+      "code": "7",
+      "name": "MALAVALLI",
+      "district_code": "22"
+    },
+    {
+      "code": "5",
+      "name": "MANDYA",
+      "district_code": "22"
+    },
+    {
+      "code": "2",
+      "name": "NAGAMANGALA",
+      "district_code": "22"
+    },
+    {
+      "code": "3",
+      "name": "PANDAVAPURA",
+      "district_code": "22"
+    },
+    {
+      "code": "4",
+      "name": "SRIRANGAPATNA",
+      "district_code": "22"
+    }
+  ],
+  "taluks_26": [
+    {
+      "code": "5",
+      "name": "HEGGADADEVANAKOTE",
+      "district_code": "26"
+    },
+    {
+      "code": "2",
+      "name": "HUNSUR",
+      "district_code": "26"
+    },
+    {
+      "code": "3",
+      "name": "K.R.NAGAR",
+      "district_code": "26"
+    },
+    {
+      "code": "4",
+      "name": "MYSORE",
+      "district_code": "26"
+    },
+    {
+      "code": "6",
+      "name": "NANJANGUD",
+      "district_code": "26"
+    },
+    {
+      "code": "1",
+      "name": "PERIYAPATANA",
+      "district_code": "26"
+    },
+    {
+      "code": "9",
+      "name": "SALIGRAMA",
+      "district_code": "26"
+    },
+    {
+      "code": "8",
+      "name": "SARAGURU",
+      "district_code": "26"
+    },
+    {
+      "code": "7",
+      "name": "T.NARASIPURA",
+      "district_code": "26"
+    }
+  ],
+  "taluks_6": [
+    {
+      "code": "8",
+      "name": "ARAKERA",
+      "district_code": "6"
+    },
+    {
+      "code": "2",
+      "name": "DEVDURGA",
+      "district_code": "6"
+    },
+    {
+      "code": "1",
+      "name": "LINGASUGUR",
+      "district_code": "6"
+    },
+    {
+      "code": "4",
+      "name": "MANVI",
+      "district_code": "6"
+    },
+    {
+      "code": "6",
+      "name": "MASKI",
+      "district_code": "6"
+    },
+    {
+      "code": "3",
+      "name": "RAICHUR",
+      "district_code": "6"
+    },
+    {
+      "code": "5",
+      "name": "SINDHANUR",
+      "district_code": "6"
+    },
+    {
+      "code": "7",
+      "name": "SIRAVARA",
+      "district_code": "6"
+    }
+  ],
+  "taluks_15": [
+    {
+      "code": "7",
+      "name": "BHADRAVATHI",
+      "district_code": "15"
+    },
+    {
+      "code": "4",
+      "name": "HOSANAGAR",
+      "district_code": "15"
+    },
+    {
+      "code": "1",
+      "name": "SAGAR",
+      "district_code": "15"
+    },
+    {
+      "code": "3",
+      "name": "SHIKARIPURA",
+      "district_code": "15"
+    },
+    {
+      "code": "6",
+      "name": "SHIVAMOGGA",
+      "district_code": "15"
+    },
+    {
+      "code": "2",
+      "name": "SORABA",
+      "district_code": "15"
+    },
+    {
+      "code": "5",
+      "name": "THIRTHALLY",
+      "district_code": "15"
+    }
+  ],
+  "taluks_18": [
+    {
+      "code": "7",
+      "name": "BHADRAVATHI",
+      "district_code": "18"
+    },
+    {
+      "code": "4",
+      "name": "HOSANAGAR",
+      "district_code": "18"
+    },
+    {
+      "code": "1",
+      "name": "SAGAR",
+      "district_code": "18"
+    },
+    {
+      "code": "3",
+      "name": "SHIKARIPURA",
+      "district_code": "18"
+    },
+    {
+      "code": "6",
+      "name": "SHIVAMOGGA",
+      "district_code": "18"
+    },
+    {
+      "code": "2",
+      "name": "SORABA",
+      "district_code": "18"
+    },
+    {
+      "code": "5",
+      "name": "THIRTHALLY",
+      "district_code": "18"
+    }
+  ],
+  "taluks_16": [
+    {
+      "code": "5",
+      "name": "BRAMHAVARA",
+      "district_code": "16"
+    },
+    {
+      "code": "4",
+      "name": "BYNDUR",
+      "district_code": "16"
+    },
+    {
+      "code": "7",
+      "name": "HEBRI",
+      "district_code": "16"
+    },
+    {
+      "code": "6",
+      "name": "KAPU",
+      "district_code": "16"
+    },
+    {
+      "code": "3",
+      "name": "KARKALA",
+      "district_code": "16"
+    },
+    {
+      "code": "1",
+      "name": "KUNDAPURA",
+      "district_code": "16"
+    },
+    {
+      "code": "2",
+      "name": "UDUPI",
+      "district_code": "16"
+    }
+  ],
+  "taluks_10": [
+    {
+      "code": "7",
+      "name": "ANKOLA",
+      "district_code": "10"
+    },
+    {
+      "code": "11",
+      "name": "BHATKAL",
+      "district_code": "10"
+    },
+    {
+      "code": "12",
+      "name": "DANDELI",
+      "district_code": "10"
+    },
+    {
+      "code": "3",
+      "name": "HALIYAL",
+      "district_code": "10"
+    },
+    {
+      "code": "10",
+      "name": "HONNAVAR",
+      "district_code": "10"
+    },
+    {
+      "code": "2",
+      "name": "JOIDA",
+      "district_code": "10"
+    },
+    {
+      "code": "1",
+      "name": "KARWAR",
+      "district_code": "10"
+    },
+    {
+      "code": "8",
+      "name": "KUMTA",
+      "district_code": "10"
+    },
+    {
+      "code": "5",
+      "name": "MUNDGOD",
+      "district_code": "10"
+    },
+    {
+      "code": "9",
+      "name": "SIDDAPUR",
+      "district_code": "10"
+    },
+    {
+      "code": "6",
+      "name": "SIRSI",
+      "district_code": "10"
+    },
+    {
+      "code": "4",
+      "name": "YELLAPUR",
+      "district_code": "10"
+    }
+  ],
+  "taluks_31": [
+    {
+      "code": "6",
+      "name": "HADAGALI",
+      "district_code": "31"
+    },
+    {
+      "code": "3",
+      "name": "HAGARIBOMMANAHALLI",
+      "district_code": "31"
+    },
+    {
+      "code": "4",
+      "name": "HARAPANAHALLI",
+      "district_code": "31"
+    },
+    {
+      "code": "1",
+      "name": "HOSPET",
+      "district_code": "31"
+    },
+    {
+      "code": "5",
+      "name": "KOTTURU",
+      "district_code": "31"
+    },
+    {
+      "code": "2",
+      "name": "KUDLIGI",
+      "district_code": "31"
+    }
+  ],
+  "taluks_3": [
+    {
+      "code": "13",
+      "name": "ALAMELA",
+      "district_code": "3"
+    },
+    {
+      "code": "7",
+      "name": "BABALESHVARA",
+      "district_code": "3"
+    },
+    {
+      "code": "4",
+      "name": "BASAVAN BAGEWADI",
+      "district_code": "3"
+    },
+    {
+      "code": "8",
+      "name": "CHADACHANA",
+      "district_code": "3"
+    },
+    {
+      "code": "12",
+      "name": "DEVARA HIPPARAGI",
+      "district_code": "3"
+    },
+    {
+      "code": "2",
+      "name": "INDI",
+      "district_code": "3"
+    },
+    {
+      "code": "11",
+      "name": "KOLHARA",
+      "district_code": "3"
+    },
+    {
+      "code": "5",
+      "name": "MUDDEBIHAL",
+      "district_code": "3"
+    },
+    {
+      "code": "6",
+      "name": "NIDAGUNDI",
+      "district_code": "3"
+    },
+    {
+      "code": "3",
+      "name": "SINDAGI",
+      "district_code": "3"
+    },
+    {
+      "code": "9",
+      "name": "TALIKOTI",
+      "district_code": "3"
+    },
+    {
+      "code": "10",
+      "name": "TIKOTA",
+      "district_code": "3"
+    },
+    {
+      "code": "1",
+      "name": "VIJAYAPURA",
+      "district_code": "3"
+    }
+  ],
+  "taluks_30": [
+    {
+      "code": "4",
+      "name": "GURUMITAKALA",
+      "district_code": "30"
+    },
+    {
+      "code": "6",
+      "name": "HUNISIGI",
+      "district_code": "30"
+    },
+    {
+      "code": "2",
+      "name": "SHAHAPUR",
+      "district_code": "30"
+    },
+    {
+      "code": "3",
+      "name": "SHORAPUR",
+      "district_code": "30"
+    },
+    {
+      "code": "5",
+      "name": "VADAGERA",
+      "district_code": "30"
+    },
+    {
+      "code": "1",
+      "name": "YADGIR",
+      "district_code": "30"
+    }
+  ],
+  "hoblis_6_5": [
+    {
+      "code": "11",
+      "name": "BADARLI",
+      "taluk_code": "5",
+      "district_code": "6"
+    },
+    {
+      "code": "4",
+      "name": "GOREBALA",
+      "taluk_code": "5",
+      "district_code": "6"
+    },
+    {
+      "code": "13",
+      "name": "GUNJALLI",
+      "taluk_code": "5",
+      "district_code": "6"
+    },
+    {
+      "code": "12",
+      "name": "HEDAGINALA",
+      "taluk_code": "5",
+      "district_code": "6"
+    },
+    {
+      "code": "3",
+      "name": "HUDA",
+      "taluk_code": "5",
+      "district_code": "6"
+    },
+    {
+      "code": "5",
+      "name": "JALIHALA",
+      "taluk_code": "5",
+      "district_code": "6"
+    },
+    {
+      "code": "8",
+      "name": "JAVALAGERA",
+      "taluk_code": "5",
+      "district_code": "6"
+    },
+    {
+      "code": "9",
+      "name": "KUNNATAGI",
+      "taluk_code": "5",
+      "district_code": "6"
+    },
+    {
+      "code": "2",
+      "name": "SALGUNDA",
+      "taluk_code": "5",
+      "district_code": "6"
+    },
+    {
+      "code": "1",
+      "name": "SINDHANURA",
+      "taluk_code": "5",
+      "district_code": "6"
+    },
+    {
+      "code": "14",
+      "name": "TURVIHALA",
+      "taluk_code": "5",
+      "district_code": "6"
+    },
+    {
+      "code": "10",
+      "name": "VALKANDINNI",
+      "taluk_code": "5",
+      "district_code": "6"
+    }
+  ],
+  "hoblis_26_4": [
+    {
+      "code": "4",
+      "name": "ILAVALA",
+      "taluk_code": "4",
+      "district_code": "26"
+    },
+    {
+      "code": "3",
+      "name": "JAYAPURA",
+      "taluk_code": "4",
+      "district_code": "26"
+    },
+    {
+      "code": "1",
+      "name": "KASABA",
+      "taluk_code": "4",
+      "district_code": "26"
+    },
+    {
+      "code": "2",
+      "name": "VARUNA",
+      "taluk_code": "4",
+      "district_code": "26"
+    }
+  ],
+  "villages_26_4_1": [
+    {
+      "code": "12",
+      "name": "AIYAJAYYANAHUNDI",
+      "hobli_code": "1",
+      "taluk_code": "4",
+      "district_code": "26"
+    },
+    {
+      "code": "38",
+      "name": "ALANAHALLI",
+      "hobli_code": "1",
+      "taluk_code": "4",
+      "district_code": "26"
+    },
+    {
+      "code": "2",
+      "name": "BANDIPALYA",
+      "hobli_code": "1",
+      "taluk_code": "4",
+      "district_code": "26"
+    },
+    {
+      "code": "18",
+      "name": "BASAVANAHALLI",
+      "hobli_code": "1",
+      "taluk_code": "4",
+      "district_code": "26"
+    },
+    {
+      "code": "23",
+      "name": "BELAVATTA",
+      "hobli_code": "1",
+      "taluk_code": "4",
+      "district_code": "26"
+    },
+    {
+      "code": "16",
+      "name": "BOGADI",
+      "hobli_code": "1",
+      "taluk_code": "4",
+      "district_code": "26"
+    },
+    {
+      "code": "41",
+      "name": "CHAMUNDIBETTA",
+      "hobli_code": "1",
+      "taluk_code": "4",
+      "district_code": "26"
+    },
+    {
+      "code": "13",
+      "name": "CHIKKAHARADANAHALLI",
+      "hobli_code": "1",
+      "taluk_code": "4",
+      "district_code": "26"
+    },
+    {
+      "code": "6",
+      "name": "CHOWDAHALLI",
+      "hobli_code": "1",
+      "taluk_code": "4",
+      "district_code": "26"
+    },
+    {
+      "code": "14",
+      "name": "DATTAGALLI",
+      "hobli_code": "1",
+      "taluk_code": "4",
+      "district_code": "26"
+    },
+    {
+      "code": "31",
+      "name": "DEVANURU",
+      "hobli_code": "1",
+      "taluk_code": "4",
+      "district_code": "26"
+    },
+    {
+      "code": "43",
+      "name": "EERANAGERE",
+      "hobli_code": "1",
+      "taluk_code": "4",
+      "district_code": "26"
+    },
+    {
+      "code": "5",
+      "name": "GORURU",
+      "hobli_code": "1",
+      "taluk_code": "4",
+      "district_code": "26"
+    },
+    {
+      "code": "7",
+      "name": "HALALU",
+      "hobli_code": "1",
+      "taluk_code": "4",
+      "district_code": "26"
+    },
+    {
+      "code": "33",
+      "name": "HANCHYA",
+      "hobli_code": "1",
+      "taluk_code": "4",
+      "district_code": "26"
+    },
+    {
+      "code": "22",
+      "name": "HEBBALU",
+      "hobli_code": "1",
+      "taluk_code": "4",
+      "district_code": "26"
+    },
+    {
+      "code": "19",
+      "name": "HIN KAL",
+      "hobli_code": "1",
+      "taluk_code": "4",
+      "district_code": "26"
+    },
+    {
+      "code": "3",
+      "name": "HOSAHUNDI",
+      "hobli_code": "1",
+      "taluk_code": "4",
+      "district_code": "26"
+    },
+    {
+      "code": "20",
+      "name": "HUTAGALLI",
+      "hobli_code": "1",
+      "taluk_code": "4",
+      "district_code": "26"
+    },
+    {
+      "code": "29",
+      "name": "KALASTAVADI",
+      "hobli_code": "1",
+      "taluk_code": "4",
+      "district_code": "26"
+    },
+    {
+      "code": "30",
+      "name": "KESARE",
+      "hobli_code": "1",
+      "taluk_code": "4",
+      "district_code": "26"
+    },
+    {
+      "code": "35",
+      "name": "KUKKARAHALLI",
+      "hobli_code": "1",
+      "taluk_code": "4",
+      "district_code": "26"
+    },
+    {
+      "code": "8",
+      "name": "KUPPALURU",
+      "hobli_code": "1",
+      "taluk_code": "4",
+      "district_code": "26"
+    },
+    {
+      "code": "40",
+      "name": "KURUBARAHALLI",
+      "hobli_code": "1",
+      "taluk_code": "4",
+      "district_code": "26"
+    },
+    {
+      "code": "36",
+      "name": "KYATAMARANAHALLI",
+      "hobli_code": "1",
+      "taluk_code": "4",
+      "district_code": "26"
+    },
+    {
+      "code": "28",
+      "name": "LAKSHMEEPURA",
+      "hobli_code": "1",
+      "taluk_code": "4",
+      "district_code": "26"
+    },
+    {
+      "code": "11",
+      "name": "LINGABUDI",
+      "hobli_code": "1",
+      "taluk_code": "4",
+      "district_code": "26"
+    },
+    {
+      "code": "1",
+      "name": "MAISURU",
+      "hobli_code": "1",
+      "taluk_code": "4",
+      "district_code": "26"
+    },
+    {
+      "code": "15",
+      "name": "MALALAVADI",
+      "hobli_code": "1",
+      "taluk_code": "4",
+      "district_code": "26"
+    },
+    {
+      "code": "4",
+      "name": "MANDAKALLI",
+      "hobli_code": "1",
+      "taluk_code": "4",
+      "district_code": "26"
+    },
+    {
+      "code": "21",
+      "name": "MARAGOWDANAHALLI",
+      "hobli_code": "1",
+      "taluk_code": "4",
+      "district_code": "26"
+    },
+    {
+      "code": "24",
+      "name": "METAGALLI",
+      "hobli_code": "1",
+      "taluk_code": "4",
+      "district_code": "26"
+    },
+    {
+      "code": "9",
+      "name": "NACHANAHALLI",
+      "hobli_code": "1",
+      "taluk_code": "4",
+      "district_code": "26"
+    },
+    {
+      "code": "39",
+      "name": "NADANAHALLI",
+      "hobli_code": "1",
+      "taluk_code": "4",
+      "district_code": "26"
+    },
+    {
+      "code": "27",
+      "name": "NAGANAHALLI",
+      "hobli_code": "1",
+      "taluk_code": "4",
+      "district_code": "26"
+    },
+    {
+      "code": "42",
+      "name": "PADUVARAHALLI",
+      "hobli_code": "1",
+      "taluk_code": "4",
+      "district_code": "26"
+    },
+    {
+      "code": "32",
+      "name": "RAMMANAHALLI",
+      "hobli_code": "1",
+      "taluk_code": "4",
+      "district_code": "26"
+    },
+    {
+      "code": "34",
+      "name": "SATAGALLI",
+      "hobli_code": "1",
+      "taluk_code": "4",
+      "district_code": "26"
+    },
+    {
+      "code": "10",
+      "name": "SHREERAMPURA",
+      "hobli_code": "1",
+      "taluk_code": "4",
+      "district_code": "26"
+    },
+    {
+      "code": "26",
+      "name": "SHYADANAHALLI",
+      "hobli_code": "1",
+      "taluk_code": "4",
+      "district_code": "26"
+    },
+    {
+      "code": "25",
+      "name": "SIDDALINGAPURA",
+      "hobli_code": "1",
+      "taluk_code": "4",
+      "district_code": "26"
+    },
+    {
+      "code": "17",
+      "name": "VIJAYASHREEPURA",
+      "hobli_code": "1",
+      "taluk_code": "4",
+      "district_code": "26"
+    },
+    {
+      "code": "37",
+      "name": "YARAGANAHALLI",
+      "hobli_code": "1",
+      "taluk_code": "4",
+      "district_code": "26"
+    }
+  ],
+  "hoblis_22_4": [
+    {
+      "code": "4",
+      "name": "ARAKERE",
+      "taluk_code": "4",
+      "district_code": "22"
+    },
+    {
+      "code": "5",
+      "name": "BELAGOLA",
+      "taluk_code": "4",
+      "district_code": "22"
+    },
+    {
+      "code": "2",
+      "name": "K SHETTIHALLI-1",
+      "taluk_code": "4",
+      "district_code": "22"
+    },
+    {
+      "code": "3",
+      "name": "K SHETTIHALLI-2",
+      "taluk_code": "4",
+      "district_code": "22"
+    },
+    {
+      "code": "1",
+      "name": "KASABA",
+      "taluk_code": "4",
+      "district_code": "22"
+    }
+  ],
+  "villages_22_4_5": [
+    {
+      "code": "14",
+      "name": "ANAGALLI",
+      "hobli_code": "5",
+      "taluk_code": "4",
+      "district_code": "22"
+    },
+    {
+      "code": "9",
+      "name": "AVVERAHALLI BE",
+      "hobli_code": "5",
+      "taluk_code": "4",
+      "district_code": "22"
+    },
+    {
+      "code": "18",
+      "name": "B AGRAHARA",
+      "hobli_code": "5",
+      "taluk_code": "4",
+      "district_code": "22"
+    },
+    {
+      "code": "5",
+      "name": "BALAMURIBE",
+      "hobli_code": "5",
+      "taluk_code": "4",
+      "district_code": "22"
+    },
+    {
+      "code": "10",
+      "name": "BASTIPURA",
+      "hobli_code": "5",
+      "taluk_code": "4",
+      "district_code": "22"
+    },
+    {
+      "code": "7",
+      "name": "BEECHANAKUPPE",
+      "hobli_code": "5",
+      "taluk_code": "4",
+      "district_code": "22"
+    },
+    {
+      "code": "1",
+      "name": "BELAGOLA",
+      "hobli_code": "5",
+      "taluk_code": "4",
+      "district_code": "22"
+    },
+    {
+      "code": "19",
+      "name": "BRAHMAPURABE",
+      "hobli_code": "5",
+      "taluk_code": "4",
+      "district_code": "22"
+    },
+    {
+      "code": "13",
+      "name": "CHAKKANAKUPPE BE",
+      "hobli_code": "5",
+      "taluk_code": "4",
+      "district_code": "22"
+    },
+    {
+      "code": "6",
+      "name": "EDATITTUBE",
+      "hobli_code": "5",
+      "taluk_code": "4",
+      "district_code": "22"
+    },
+    {
+      "code": "3",
+      "name": "HONGAHALLI",
+      "hobli_code": "5",
+      "taluk_code": "4",
+      "district_code": "22"
+    },
+    {
+      "code": "11",
+      "name": "HOSAHALLI",
+      "hobli_code": "5",
+      "taluk_code": "4",
+      "district_code": "22"
+    },
+    {
+      "code": "2",
+      "name": "HULIKERE",
+      "hobli_code": "5",
+      "taluk_code": "4",
+      "district_code": "22"
+    },
+    {
+      "code": "12",
+      "name": "KAREKURA",
+      "hobli_code": "5",
+      "taluk_code": "4",
+      "district_code": "22"
+    },
+    {
+      "code": "21",
+      "name": "KARIMANTE BE",
+      "hobli_code": "5",
+      "taluk_code": "4",
+      "district_code": "22"
+    },
+    {
+      "code": "20",
+      "name": "KEMPALINGAPURA BE",
+      "hobli_code": "5",
+      "taluk_code": "4",
+      "district_code": "22"
+    },
+    {
+      "code": "22",
+      "name": "KRISHNARAJASAGARA",
+      "hobli_code": "5",
+      "taluk_code": "4",
+      "district_code": "22"
+    },
+    {
+      "code": "8",
+      "name": "KUPPEDADA BE",
+      "hobli_code": "5",
+      "taluk_code": "4",
+      "district_code": "22"
+    },
+    {
+      "code": "4",
+      "name": "MAJJIGEPURA",
+      "hobli_code": "5",
+      "taluk_code": "4",
+      "district_code": "22"
+    },
+    {
+      "code": "16",
+      "name": "MOGARAHALLI",
+      "hobli_code": "5",
+      "taluk_code": "4",
+      "district_code": "22"
+    },
+    {
+      "code": "17",
+      "name": "PALAHALLI",
+      "hobli_code": "5",
+      "taluk_code": "4",
+      "district_code": "22"
+    },
+    {
+      "code": "15",
+      "name": "PURABE",
+      "hobli_code": "5",
+      "taluk_code": "4",
+      "district_code": "22"
+    }
+  ],
+  "villages_6_5_1": [
+    {
+      "code": "2",
+      "name": "AMARAPURA",
+      "hobli_code": "1",
+      "taluk_code": "5",
+      "district_code": "6"
+    },
+    {
+      "code": "5",
+      "name": "ELARAGI D",
+      "hobli_code": "1",
+      "taluk_code": "5",
+      "district_code": "6"
+    },
+    {
+      "code": "4",
+      "name": "HOSALAPURA",
+      "hobli_code": "1",
+      "taluk_code": "5",
+      "district_code": "6"
+    },
+    {
+      "code": "3",
+      "name": "HOSALLI E",
+      "hobli_code": "1",
+      "taluk_code": "5",
+      "district_code": "6"
+    },
+    {
+      "code": "9",
+      "name": "JOLADARASI D",
+      "hobli_code": "1",
+      "taluk_code": "5",
+      "district_code": "6"
+    },
+    {
+      "code": "6",
+      "name": "KONGANAHATTI D",
+      "hobli_code": "1",
+      "taluk_code": "5",
+      "district_code": "6"
+    },
+    {
+      "code": "8",
+      "name": "SASAHALLI",
+      "hobli_code": "1",
+      "taluk_code": "5",
+      "district_code": "6"
+    },
+    {
+      "code": "7",
+      "name": "SIDDHAPURA D",
+      "hobli_code": "1",
+      "taluk_code": "5",
+      "district_code": "6"
+    },
+    {
+      "code": "1",
+      "name": "SINDHANURA",
+      "hobli_code": "1",
+      "taluk_code": "5",
+      "district_code": "6"
+    },
+    {
+      "code": "10",
+      "name": "SINDHANURARUH1",
+      "hobli_code": "1",
+      "taluk_code": "5",
+      "district_code": "6"
+    },
+    {
+      "code": "11",
+      "name": "SINDHANURARUH2",
+      "hobli_code": "1",
+      "taluk_code": "5",
+      "district_code": "6"
+    },
+    {
+      "code": "12",
+      "name": "SINDHANURARUH3",
+      "hobli_code": "1",
+      "taluk_code": "5",
+      "district_code": "6"
+    },
+    {
+      "code": "13",
+      "name": "SINDHANURARUH4",
+      "hobli_code": "1",
+      "taluk_code": "5",
+      "district_code": "6"
+    }
+  ]
+}

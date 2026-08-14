@@ -1,0 +1,42 @@
+{
+  "ec_number": "EC_FORM15_45_1A_TEST",
+  "is_nil": false,
+  "transactions": [
+    {
+      "sro_code": "SRO_SRIRANGAPATNA",
+      "sro_name": "Sub Registrar Office Srirangapatna",
+      "document_number": "4512",
+      "book_number": "1",
+      "registration_year": 2012,
+      "registration_date": "2012-05-14",
+      "deed_nature": "SALE_DEED",
+      "consideration_value": 450000.0,
+      "stamp_duty_paid": 25000.0,
+      "executants": [
+        { "name": "Kengegowda Ramappa", "role": "SELLER" }
+      ],
+      "claimants": [
+        { "name": "M. Nanjegowda", "role": "BUYER" }
+      ],
+      "property_description": "Agricultural land Sy No 45/1A Palahalli measuring 2 Acres 14 Guntas"
+    },
+    {
+      "sro_code": "SRO_SRIRANGAPATNA",
+      "sro_name": "Sub Registrar Office Srirangapatna",
+      "document_number": "1204",
+      "book_number": "1",
+      "registration_year": 1984,
+      "registration_date": "1984-03-10",
+      "deed_nature": "PARTITION_DEED",
+      "consideration_value": 15000.0,
+      "stamp_duty_paid": 300.0,
+      "executants": [
+        { "name": "Ancestral Joint Family", "role": "EXECUTANT" }
+      ],
+      "claimants": [
+        { "name": "Kengegowda Ramappa", "role": "CLAIMANT" }
+      ],
+      "property_description": "Ancestral partition of plot Sy No 45"
+    }
+  ]
+}
